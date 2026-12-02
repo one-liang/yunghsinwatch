@@ -2,7 +2,7 @@
 export default {
   "nav.collection": "時計系列",
   "nav.boutique": "專賣店",
-  "nav.boutique.store": "精品店",
+  "nav.boutique.store": "關於專賣店",
   "nav.boutique.team": "我們的團隊",
   "nav.boutique.about": "關於永新",
   "nav.service": "維修保養",
