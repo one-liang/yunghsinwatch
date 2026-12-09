@@ -516,7 +516,7 @@ export default {
   "store.map.title": "Map of our points of sale",
 
   "store.yungHsin.name": "Patek Philippe Boutique Taipei by Yung Hsin Watch",
-  "store.yungHsin.address": "No. 82, Sec. 1, Jhongcheng Rd., 11148 Taipei",
+  "store.yungHsin.address": "No. 82, Sec. 1, Zhongcheng Rd., Shilin Dist., Taipei City",
   "store.cortina.name": "Patek Philippe Boutique Taipei by Cortina Watch",
   "store.cortina.address": "Taipei 101 Mall - 2F., No. 45, Shihfu Rd., 11049 Taipei",
   "store.kingSign.name": "Patek Philippe Boutique Taipei by King Sign Watch",
@@ -538,7 +538,7 @@ export default {
   "store.day.sat": "Saturday",
   "store.day.sun": "Sunday",
   "store.yungHsin.url":
-    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Yung%20Hsin%20Watch%2C%20No.%2082%2C%20Sec.%201%2C%20Jhongcheng%20Rd.%2C%2011148%20Taipei%2C%20Taiwan&hl=en",
+    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Yung%20Hsin%20Watch%2C%20No.%2082%2C%20Sec.%201%2C%20Zhongcheng%20Rd.%2C%20Shilin%20Dist.%2C%20Taipei%20City%2C%20Taiwan&hl=en",
   "store.cortina.url":
     "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Cortina%20Watch%2C%20Taipei%20101%20Mall%202F%2C%20No.%2045%2C%20Shihfu%20Rd.%2C%2011049%20Taipei%2C%20Taiwan&hl=en",
   "store.kingSign.url":
