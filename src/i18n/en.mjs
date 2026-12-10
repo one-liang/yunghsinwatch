@@ -540,7 +540,7 @@ export default {
   "store.yungHsin.url":
     "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Yung%20Hsin%20Watch%2C%20No.%2082%2C%20Sec.%201%2C%20Zhongcheng%20Rd.%2C%20Shilin%20Dist.%2C%20Taipei%20City%2C%20Taiwan&hl=en",
   "store.cortina.url":
-    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Cortina%20Watch%2C%20Taipei%20101%20Mall%202F%2C%20No.%2045%2C%20Shihfu%20Rd.%2C%2011049%20Taipei%2C%20Taiwan&hl=en",
+    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Cortina%20Watch%2C%20No.%2045%2C%20Shifu%20Rd.%2C%20Xinyi%20Dist.%2C%20Taipei%20City%2C%20Taiwan&hl=en",
   "store.kingSign.url":
     "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20King%20Sign%20Watch%2C%20No.%20231-1%2C%20Sec.%204%2C%20Zhongxiao%20E.%20Rd.%2C%2010692%20Taipei%2C%20Taiwan&hl=en",
   "store.nineTwo.url":
