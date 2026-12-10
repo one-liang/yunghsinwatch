@@ -538,13 +538,13 @@ export default {
   "store.day.sat": "Saturday",
   "store.day.sun": "Sunday",
   "store.yungHsin.url":
-    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Yung%20Hsin%20Watch%2C%20No.%2082%2C%20Sec.%201%2C%20Zhongcheng%20Rd.%2C%20Shilin%20Dist.%2C%20Taipei%20City%2C%20Taiwan&hl=en",
+    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Yung%20Hsin%20Watch%2C%20No.%2082%2C%20Sec.%201%2C%20Zhongcheng%20Rd.%2C%20Shilin%20Dist.%2C%20Taipei%20City%2C%20Taiwan&destination_place_id=ChIJyY1wnWCvQjQRJk6jz6KfQJQ&hl=en",
   "store.cortina.url":
-    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Cortina%20Watch%2C%20No.%2045%2C%20Shifu%20Rd.%2C%20Xinyi%20Dist.%2C%20Taipei%20City%2C%20Taiwan&hl=en",
+    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Cortina%20Watch%2C%20No.%2045%2C%20Shifu%20Rd.%2C%20Xinyi%20Dist.%2C%20Taipei%20City%2C%20Taiwan&destination_place_id=ChIJU4LG0LarQjQRGgS4z9lSb9Q&hl=en",
   "store.kingSign.url":
-    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20King%20Sign%20Watch%2C%20No.%20231-1%2C%20Sec.%204%2C%20Zhongxiao%20E.%20Rd.%2C%2010692%20Taipei%2C%20Taiwan&hl=en",
+    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20King%20Sign%20Watch%2C%20No.%20231-1%2C%20Sec.%204%2C%20Zhongxiao%20E.%20Rd.%2C%2010692%20Taipei%2C%20Taiwan&destination_place_id=ChIJ21SQz8WrQjQRlw3b__SizOU&hl=en",
   "store.nineTwo.url":
-    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Nine-Two%20Watch%2C%20No.%20109%2C%20Sec.%201%2C%20Yanping%20N.%20Rd.%2C%2010350%20Taipei%2C%20Taiwan&hl=en",
+    "https://www.google.com/maps/dir/?api=1&destination=Patek%20Philippe%20Boutique%20Taipei%20by%20Nine-Two%20Watch%2C%20No.%20109%2C%20Sec.%201%2C%20Yanping%20N.%20Rd.%2C%2010350%20Taipei%2C%20Taiwan&destination_place_id=ChIJNzkQrKSpQjQRfu2OTNy21gA&hl=en",
 
   "footer.address": "No. 82, Sec. 1, Zhongcheng Rd., Shilin Dist., Taipei City",
   "footer.terms": "TERMS OF SERVICE",
