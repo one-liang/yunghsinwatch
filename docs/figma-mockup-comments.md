@@ -487,7 +487,7 @@ Figma 未定義底線粗細與間距，沿用瀏覽器預設。
 - **#35 Footer**：拿掉兩個 Logo，聯絡資訊、社群與連結全部置中；mail 改為 `YH@patekboutiquebyyunghsin.com`；
   2XL 的 IG／FB 絕對定位靠右。刪除不再使用的 `footer-x.svg`、`logo-yh-light.svg`、
   `logo-patek-philippe-light.svg`。（Figma MD 的 Footer frame 還是舊 mail，以 2XL 為準。）
-- **#41 Banner**：3 張輪播、每 2 秒切換（`src/js/index.js`），比例依 Figma：
+- **#41 Banner**：3 張輪播、每 5 秒切換（原為 2 秒，2026-12-17 調整）（`src/js/index.js`），比例依 Figma：
   平常 16:9（和原圖同比例，LG 1024×576、XL 1280×720 不裁切），2XL（1536px）以上 1536:800 且不設高度上限，
   寬螢幕等比放大（原本固定 800px 高，螢幕越寬圖被裁越多）；窄螢幕最矮 350px，底圖放大 1.1 倍貼齊底緣（Figma SM）。
   用 aspect-ratio 而非 vw，捲軸寬度不影響比例；圖上原本的文字層保留在 HTML 但加 `hidden`。圖片：用你放在根目錄 `41/` 的「改-01～03」（4000×2250，依序為 5738G、7043G、7340/1R）

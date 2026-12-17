@@ -72,9 +72,9 @@
 
   new window.Swiper(carousel, {
     loop: true,
-    // Mockup comment #41：輪播速度 2 秒。
+    // 每張停留 5 秒（原為 Mockup comment #41 的 2 秒，後依需求調整）。
     autoplay: {
-      delay: 2000,
+      delay: 5000,
     },
     a11y: {
       enabled: false,
